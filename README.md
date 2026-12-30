@@ -1,6 +1,6 @@
 # 武汉设计工程学院 · 藏龙岛校区
 
-**项目作者与制作人 [@chinabestpvper-sys](https://github.com/chinabestpvper-sys)**
+项目作者与制作人　**轩恒**
 
 Unreal Engine 5.9 · 第一人称校园漫游 · 写实版 2.0
 
