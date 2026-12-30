@@ -1,0 +1,13 @@
+* -text
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary
+*.png binary
+*.ico binary
+*.wav binary
+*.fbx binary

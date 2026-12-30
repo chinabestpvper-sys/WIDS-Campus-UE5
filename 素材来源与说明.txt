@@ -1,0 +1,40 @@
+武汉设计工程学院藏龙岛校区    复原依据与素材说明
+
+校园平面
+地图数据 © OpenStreetMap contributors，使用开放数据库许可协议 ODbL。
+https://www.openstreetmap.org/way/384285204
+https://www.openstreetmap.org/copyright
+导览、导览牌和场景轮廓使用地图投影与工程数据。地理边界沿用建模时的版本，校内道路、花坛、建筑和水岸经过游戏化处理。
+地图摘录和随附地图几何数据沿用 ODbL。相关文件见随附“地图数据”目录。
+https://opendatacommons.org/licenses/odbl/1-0/
+
+图像参考
+校方校园风光
+https://www.wids.edu.cn/xxgk/xyfg.htm
+实景全景
+https://www.720yun.com/t/80vkbm89pfw?scene_id=95283873
+本地校园实拍用于比对得一堂正面、广场、入口导览牌、运动场与行道环境，正式项目用到了得一堂立面的横幅小块纹理。
+校园照片与全景用作造型依据，压缩包未收录整段私人视频、原始校园摄影合集或全景源文件。
+
+表面与天空
+以下资源来自 Poly Haven，按 CC0 提供。包括表面颜色、法线或环境信息。
+https://polyhaven.com/license
+道路    https://polyhaven.com/a/asphalt_02
+砖墙    https://polyhaven.com/a/brick_wall_09
+石材    https://polyhaven.com/a/concrete_floor_worn_001
+草地    https://polyhaven.com/a/leafy_grass
+屋面    https://polyhaven.com/a/grey_roof_tiles
+天空    https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+开发阶段另试用了 brown_planks_03、clay_roof_tiles、red_brick_03。最终木板取自生成的材质图。
+游戏中的日照、云动、水面波纹、窗玻璃、风动和水鸟游动由虚幻引擎材质及关卡设置控制。
+
+内置 ImageGen
+共 11 张生成图。elevation.png 用于观察立面层次。其余 10 张作为建模材质使用。
+paving        广场石料        bough        树叶和枝梢
+windows       窗后景象        lotus        荷叶
+timber        木板            rushes       水边和地被植物
+track         塑胶跑道        litter       零散落叶
+feather       水鸟羽毛        shops        临街店内示意
+店内商品、房间、陈设、门头及部分附属细节可能与现实不同。生成图不用于推断建筑尺寸或校界。
+导览图和索引文字从工程坐标绘制，脚步声和环境声为本项目合成。
+引擎及第三方运行库的权利归原权利人，随程序保留原有声明。本项目用于个人学习与校园场景研究，未获校方测绘或验收认证。

@@ -1,0 +1,8 @@
+地图数据 © OpenStreetMap contributors，ODbL
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+survey.json 是校园及周边的地图轮廓摘录，survey 是工作文件名，不代表实地测量。
+MapGeometry.json 用于绘制游戏导览，含模型生成的路径、楼栋、植被和球场等几何数据。
+平面坐标单位为米，以东经 114.40375°、北纬 30.40389°为原点，方位等距投影，局部水平轴旋转 45°。
+模型使用 x、y，虚幻引擎使用 X=100y、Y=100x，Z 轴向上。

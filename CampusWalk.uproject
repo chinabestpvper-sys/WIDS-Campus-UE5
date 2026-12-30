@@ -1,0 +1,13 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Games",
+    "Description": "Wuhan Institute of Design and Sciences | Zanglong Island | A first-person campus walk",
+    "Plugins": [
+        {"Name":"EnhancedInput","Enabled":true},
+        {"Name":"PythonScriptPlugin","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"EditorScriptingUtilities","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"GeometryScripting","Enabled":true,"TargetAllowList":["Editor"]},
+        {"Name":"BlueprintToolsets","Enabled":true,"TargetAllowList":["Editor"]}
+    ]
+}
